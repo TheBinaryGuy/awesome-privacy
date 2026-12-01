@@ -3560,6 +3560,7 @@ categories:
 
       - name: HushOS
         url: https://hushos.com
+        icon: https://hushos.com/apple-touch-icon.png
         github: HushOS/HushOS
         openSource: true
         androidApp: com.hushos.app
